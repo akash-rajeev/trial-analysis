@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-d1a3edc33ee327b6eaf610f2d416b426"}, "mark": {"type": "bar", "size": 60}, "encoding": {"color": {"field": "modality", "legend": null, "scale": {"domain": ["Tabular", "Text", "MeSH"], "range": ["#2196F3", "#4CAF50", "#FF9800"]}, "type": "nominal"}, "tooltip": [{"field": "modality", "title": "Modality", "type": "nominal"}, {"field": "value", "format": ".3f", "title": "Score", "type": "quantitative"}, {"field": "metric", "title": "Metric", "type": "nominal"}, {"field": "phase", "title": "Phase", "type": "nominal"}], "x": {"axis": {"labelFontSize": 13}, "field": "modality", "title": "Modality", "type": "nominal"}, "y": {"field": "value", "scale": {"domain": [0, 1]}, "title": "Score", "type": "quantitative"}}, "height": 350, "params": [{"name": "metric_param", "bind": {"input": "select", "options": ["F1", "ROC-AUC", "PR-AUC"], "name": "Metric: "}, "value": "PR-AUC"}, {"name": "phase_param", "bind": {"input": "select", "options": ["Phase1", "Phase2", "Phase3", "Phase4"], "name": "Phase: "}, "value": "Phase1"}], "title": {"text": "Modality Comparison \u2014 Best Model Score", "fontSize": 14, "fontWeight": "bold"}, "transform": [{"filter": "((datum.metric === metric_param) && (datum.phase === phase_param))"}], "width": 400, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-d1a3edc33ee327b6eaf610f2d416b426": [{"modality": "MeSH", "phase": "Phase1", "metric": "F1", "value": 0.5457}, {"modality": "MeSH", "phase": "Phase1", "metric": "PR-AUC", "value": 0.5597}, {"modality": "MeSH", "phase": "Phase1", "metric": "ROC-AUC", "value": 0.6086}, {"modality": "MeSH", "phase": "Phase2", "metric": "F1", "value": 0.5296}, {"modality": "MeSH", "phase": "Phase2", "metric": "PR-AUC", "value": 0.5416}, {"modality": "MeSH", "phase": "Phase2", "metric": "ROC-AUC", "value": 0.6677}, {"modality": "MeSH", "phase": "Phase3", "metric": "F1", "value": 0.7322}, {"modality": "MeSH", "phase": "Phase3", "metric": "PR-AUC", "value": 0.7955}, {"modality": "MeSH", "phase": "Phase3", "metric": "ROC-AUC", "value": 0.7604}, {"modality": "MeSH", "phase": "Phase4", "metric": "F1", "value": 0.5548}, {"modality": "MeSH", "phase": "Phase4", "metric": "PR-AUC", "value": 0.5849}, {"modality": "MeSH", "phase": "Phase4", "metric": "ROC-AUC", "value": 0.6894}, {"modality": "Tabular", "phase": "Phase1", "metric": "F1", "value": 0.7203}, {"modality": "Tabular", "phase": "Phase1", "metric": "PR-AUC", "value": 0.756}, {"modality": "Tabular", "phase": "Phase1", "metric": "ROC-AUC", "value": 0.8358}, {"modality": "Tabular", "phase": "Phase2", "metric": "F1", "value": 0.6558}, {"modality": "Tabular", "phase": "Phase2", "metric": "PR-AUC", "value": 0.6771}, {"modality": "Tabular", "phase": "Phase2", "metric": "ROC-AUC", "value": 0.8147}, {"modality": "Tabular", "phase": "Phase3", "metric": "F1", "value": 0.7616}, {"modality": "Tabular", "phase": "Phase3", "metric": "PR-AUC", "value": 0.8131}, {"modality": "Tabular", "phase": "Phase3", "metric": "ROC-AUC", "value": 0.795}, {"modality": "Tabular", "phase": "Phase4", "metric": "F1", "value": 0.6368}, {"modality": "Tabular", "phase": "Phase4", "metric": "PR-AUC", "value": 0.7131}, {"modality": "Tabular", "phase": "Phase4", "metric": "ROC-AUC", "value": 0.8277}, {"modality": "Text", "phase": "Phase1", "metric": "F1", "value": 0.5803}, {"modality": "Text", "phase": "Phase1", "metric": "PR-AUC", "value": 0.6371}, {"modality": "Text", "phase": "Phase1", "metric": "ROC-AUC", "value": 0.7071}, {"modality": "Text", "phase": "Phase2", "metric": "F1", "value": 0.5372}, {"modality": "Text", "phase": "Phase2", "metric": "PR-AUC", "value": 0.5593}, {"modality": "Text", "phase": "Phase2", "metric": "ROC-AUC", "value": 0.6857}, {"modality": "Text", "phase": "Phase3", "metric": "F1", "value": 0.7552}, {"modality": "Text", "phase": "Phase3", "metric": "PR-AUC", "value": 0.8155}, {"modality": "Text", "phase": "Phase3", "metric": "ROC-AUC", "value": 0.7839}, {"modality": "Text", "phase": "Phase4", "metric": "F1", "value": 0.6144}, {"modality": "Text", "phase": "Phase4", "metric": "PR-AUC", "value": 0.6154}, {"modality": "Text", "phase": "Phase4", "metric": "ROC-AUC", "value": 0.7267}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

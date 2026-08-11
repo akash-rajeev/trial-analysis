@@ -1,0 +1,13 @@
+phase,modality,model,F1,ROC-AUC,PR-AUC
+phase1,Text,LogisticRegression,0.5803,0.6749,0.6001
+phase1,Text,RandomForest,0.4181,0.6959,0.6224
+phase1,Text,HistGradientBoosting,0.5763,0.7071,0.6371
+phase2,Text,LogisticRegression,0.5372,0.6752,0.5587
+phase2,Text,RandomForest,0.3599,0.6745,0.5534
+phase2,Text,HistGradientBoosting,0.4464,0.6857,0.5593
+phase3,Text,LogisticRegression,0.7047,0.7509,0.7853
+phase3,Text,RandomForest,0.7547,0.7774,0.8137
+phase3,Text,HistGradientBoosting,0.7515,0.7839,0.8155
+phase4,Text,LogisticRegression,0.6144,0.716,0.6012
+phase4,Text,RandomForest,0.471,0.7267,0.6154
+phase4,Text,HistGradientBoosting,0.5482,0.7229,0.5962

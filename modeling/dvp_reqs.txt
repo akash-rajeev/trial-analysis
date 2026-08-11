@@ -1,0 +1,29 @@
+﻿# for these packages, you can download most recent version i think
+
+
+# core data
+pandas==2.2.2
+numpy==2.0.2
+
+
+# ml
+scikit-learn==1.6.1
+
+
+# deep learning / text modality (biobert stuff)
+transformers==5.0.0
+torch==2.10.0+cu128  # Colab GPU version; see note below
+
+
+# viz
+matplotlib==3.10.0
+seaborn==0.13.2
+
+
+# note: torch version depends on environment
+# Colab GPU:  torch==2.10.0+cu128
+# Colab CPU:  torch==2.10.0+cpu
+
+
+# Local GPU:  visit https://pytorch.org/get-started/locally/ for correct install command
+# Local CPU:  pip install torch

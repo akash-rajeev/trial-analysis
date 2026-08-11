@@ -1,0 +1,13 @@
+phase,modality,model,F1,ROC-AUC,PR-AUC
+Phase1,MeSH,LogisticRegression,0.5247,0.5881,0.509
+Phase1,MeSH,RandomForest,0.5397,0.6039,0.5524
+Phase1,MeSH,HistGradientBoosting,0.4026,0.597,0.5412
+Phase2,MeSH,LogisticRegression,0.5192,0.627,0.478
+Phase2,MeSH,RandomForest,0.533,0.6727,0.5479
+Phase2,MeSH,HistGradientBoosting,0.4062,0.6489,0.5307
+Phase3,MeSH,LogisticRegression,0.7034,0.6991,0.6953
+Phase3,MeSH,RandomForest,0.7317,0.7589,0.7973
+Phase3,MeSH,HistGradientBoosting,0.6878,0.7147,0.7481
+Phase4,MeSH,LogisticRegression,0.5588,0.638,0.4962
+Phase4,MeSH,RandomForest,0.5439,0.6728,0.564
+Phase4,MeSH,HistGradientBoosting,0.4915,0.6894,0.5744
